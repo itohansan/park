@@ -2,6 +2,8 @@
 
 A 3D portfolio you can walk through. Move a character around a small park and click the signs to open my projects.
 
+**Live demo:** https://park-drab.vercel.app/
+
 ![A low-poly park with hedges, trees, a fountain, project signs and a small character on the path](docs/screenshot.png)
 
 ## Features
