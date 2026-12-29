@@ -107,18 +107,21 @@ function stopSound(name) {
 }
 const modalContent = {
   Poject1: {
-    title: "Project One",
-    content: "this is project one. hello orld",
+    title: "FitSync",
+    content:
+      "A subscription app that generates weekly workout plans with AI. Built with Next.js, TypeScript, Clerk, Stripe and Prisma.",
     link: "https://fitsync-p2ox.vercel.app/",
   },
   Project2: {
-    title: "Project Two",
-    content: "this is project one. hello orld",
+    title: "Nigerian Soup Kitchen",
+    content:
+      "A recipe site for eleven Nigerian soups, with category filters and a page for each recipe. Built with Next.js and Tailwind CSS.",
     link: "https://soup-kitchen-21zf.vercel.app/",
   },
   Project3: {
-    title: "Project Three",
-    content: "hello world 3",
+    title: "Party Bün",
+    content:
+      "A website concept for an events and nightlife brand, with draggable carousels. Built with React, Vite and React Spring.",
     link: "https://party-gules.vercel.app/",
   },
 };
